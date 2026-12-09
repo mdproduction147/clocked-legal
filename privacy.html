@@ -10,61 +10,99 @@
   h1 { font-size: 28px; margin-bottom: 4px; }
   h2 { font-size: 20px; margin-top: 32px; }
   .muted { color: #6e6e73; }
+  .short { border: 2px solid currentColor; border-radius: 16px; padding: 4px 20px; margin: 24px 0; }
   @media (prefers-color-scheme: dark) { .muted { color: #a1a1a6; } a { color: #4da3ff; } }
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid rgba(128,128,128,0.3); }
 </style>
+<script src="legal-config.js"></script>
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Clocked, by MD Production (Australia). Last updated 8 December 2026.</p>
+<p class="muted">Clocked, by <span data-legal="operatorName">MD Production</span> (<span data-legal="country">Australia</span>).
+  Version <span data-legal="version">2026-12</span>. Last updated <span data-legal="lastUpdated">9 December 2026</span>.</p>
 
-<p>Clocked helps you see and reduce the time you spend on your phone, and lets you compete with friends in small groups called clans. This policy explains what information Clocked uses, what leaves your iPhone, and how to delete it.</p>
+<p>Clocked helps you see and cut down the time you spend on your phone, and lets you compete with friends in small groups called clans. This policy explains what information Clocked uses, what leaves your iPhone, who can see it, and how to delete it.</p>
 
+<div class="short">
 <h2>The short version</h2>
 <ul>
-  <li>Your Screen Time data stays on your iPhone. Clocked never uploads the names of apps you use or Apple's Screen Time tokens.</li>
-  <li>If you join a clan, Clocked uploads one number per day for that clan: the total minutes you spent in the clan's apps.</li>
-  <li>An account is only needed for clans. Home works without one.</li>
-  <li>You can delete your account and all server data at any time in Settings.</li>
-  <li>No ads, no tracking, no selling of data.</li>
+  <li>Clocked is for people aged 16 and over.</li>
+  <li>Your Screen Time data stays on your iPhone. It is never uploaded, sold, shared, used for advertising or used to build a profile of you.</li>
+  <li>Your session history, daily totals, goal, timer setup and alert settings stay on your iPhone too.</li>
+  <li>An account is only needed for clans. If you have one, we store your display name, your thumb character, and for each clan you're in, one number a day: your total minutes in that clan's apps.</li>
+  <li>When you're signed in, the app tells our server once a day that your account was active, so we can count active users. Nothing else is in that record.</li>
+  <li>Our server is in Australia (Sydney). Apple and Supabase, our US-based service providers, may access data to run sign-in, notifications and the database.</li>
+  <li>We never receive your email address, contacts, location or photos.</li>
+  <li>No ads, no tracking, no data brokers, no analytics or advertising tools in the app.</li>
+  <li>You can report or block other users. Blocking works both ways.</li>
+  <li>You can delete your account and server data any time in Settings.</li>
 </ul>
+</div>
+
+<h2>Who we are</h2>
+<p>Clocked is run by <span data-legal="operatorName">MD Production</span>, based in <span data-legal="country">Australia</span> ("we", "us"). We handle personal information in line with the Australian Privacy Act 1988 and the Australian Privacy Principles. You can reach us at <a data-legal-mail href="mailto:clockedscreentime@gmail.com">clockedscreentime@gmail.com</a>.</p>
+
+<h2>Who can use Clocked</h2>
+<p>Clocked is for people aged 16 and over. The app asks for your date of birth before you start; it only checks your age and doesn't keep the date. We don't knowingly collect information from anyone under 16. If we learn that an account belongs to someone under 16, we will delete it.</p>
 
 <h2>What stays on your iPhone</h2>
-<p>Clocked uses Apple's Screen Time (Family Controls and Device Activity) frameworks to measure your usage. Apple gives the app usage totals and opaque tokens for the apps you choose; Clocked stores these only on your device, in the app's private storage. This includes your daily totals, your goal, your session history, and which apps you selected for yourself and for each clan. None of it is sent to us.</p>
+<p>Clocked uses Apple's Screen Time frameworks (Family Controls and Device Activity) to measure your usage. Apple gives the app usage totals and private tokens for the apps you choose. Clocked keeps these only on your device, in the app and its extensions. They are never uploaded, sold, shared, used for advertising or used to build a profile of you.</p>
+<p>Also kept only on your iPhone: your session history (start and end times, and the app's name if your Shortcut passes it), daily totals, daily goal, timer setup progress, session alert settings, your answers during onboarding, and which apps you picked for yourself and for each clan. The Live Activity on your Lock Screen and Clocked's session and goal alerts are created on your iPhone; they don't go through our server.</p>
+<p>The app contains no analytics or advertising software. The only outside software library it uses is Supabase's, to talk to our server.</p>
 
 <h2>What we store on our server</h2>
-<p>Only if you sign in (to use clans), we store:</p>
+<p>Only if you sign in (which you need for clans), we store:</p>
 <table>
-  <tr><th>Data</th><th>Why</th></tr>
-  <tr><td>Your display name (the name you choose, 2 to 24 characters)</td><td>So clan members can see who is who.</td></tr>
-  <tr><td>Your Apple ID identifier (a random ID from Sign in with Apple, not your email address) and an Apple sign-in token kept on the server only</td><td>To sign you in, and to disconnect your Apple ID from Clocked when you delete your account.</td></tr>
-  <tr><td>Per-clan daily minute totals (for example "42 minutes on 8 December" for a clan)</td><td>To rank members each week and show results.</td></tr>
-  <tr><td>Your device's push notification token</td><td>To send clan notifications you have switched on.</td></tr>
-  <tr><td>Clan details you create or join: clan name, mode, the app categories it counts (from a fixed list), invite code, time zone, and membership</td><td>To run the clan.</td></tr>
-  <tr><td>Your notification preferences, and short-lived technical records (rate limits, sync times, whether tracking is on)</td><td>To respect your choices and keep the competition fair.</td></tr>
+  <tr><th>Information</th><th>Why</th></tr>
+  <tr><td>Your display name (the name you choose, 2 to 24 characters)</td><td>So clan members can see who's who.</td></tr>
+  <tr><td>Your thumb character: the look you pick (skin colour, expression, hat, glasses and other accessories, background), saved as a small piece of data. No photos.</td><td>So clan members see your character next to your name.</td></tr>
+  <tr><td>Your Apple ID identifier (a random ID from Sign in with Apple) and an Apple sign-in token kept only on the server</td><td>To sign you in, and to disconnect your Apple ID from Clocked when you delete your account.</td></tr>
+  <tr><td>Per-clan daily minute totals (for example "42 minutes on 8 December" for one clan), and whether you're currently tracking</td><td>To rank members each week and show results.</td></tr>
+  <tr><td>A daily activity record: your account ID and the date (one per account per UTC day)</td><td>Only to count how many people use Clocked each day, week and month. It has no usage times, app names or device details.</td></tr>
+  <tr><td>Your device's push notification token</td><td>To send the clan notifications you've switched on.</td></tr>
+  <tr><td>Clans you create or join: clan name, mode, the app categories it counts (from a fixed list), invite code, time zone, and membership</td><td>To run the clan.</td></tr>
+  <tr><td>Your notification preferences, and short-lived technical records (rate limits, sync times, notification queue)</td><td>To respect your choices, keep the competition fair and stop abuse.</td></tr>
+  <tr><td>Reports you make (the person, the clan, the reason and your optional note) or that are made about you</td><td>So we can review them (see "Reports, blocks and moderation"). Reports are deleted with either person's account.</td></tr>
+  <tr><td>The people you block</td><td>So that neither of you sees the other.</td></tr>
+  <tr><td>Whether you've finished setting up the timer (yes or no)</td><td>So we can see whether the setup works for people, and improve it.</td></tr>
+  <tr><td>Our moderation actions</td><td>To keep a record of what we removed and why.</td></tr>
 </table>
-<p>We never store app names you use, Screen Time tokens, your contacts, your location, or your email address. Members of a clan can see each other's display names, daily and weekly totals for that clan, and whether each member is currently tracking.</p>
+<p>Members of a clan can see each other's display names and characters, daily and weekly totals for that clan, and whether each member is currently tracking. We never store the names of apps you use, Screen Time tokens, your session history, your contacts, your location or your email address.</p>
 
-<h2>Who processes the data</h2>
-<p>Server data is stored with Supabase (our database and hosting provider). Notifications are delivered by Apple Push Notification service. Sign-in uses Sign in with Apple. These providers process data only to provide their service to us.</p>
+<h2>Sign in with Apple</h2>
+<p>Clocked asks Apple only for your name, never your email address. Apple gives us a random identifier for your Apple ID. If you share your name, the app uses it only to suggest a display name on your iPhone; it is stored on our server only if you save it as your display name. Because we never ask for your email, we don't receive it, whether or not you choose "Hide My Email".</p>
+
+<h2>Push notifications</h2>
+<p>If you allow notifications while signed in, your iPhone's push token is stored so we can send the clan notifications you've switched on in Settings (for example being overtaken or a round ending). It is removed when you sign out or delete your account, and tokens Apple reports as no longer valid are deleted automatically. Session alerts and goal alerts are created on your iPhone and don't use the push token.</p>
+
+<h2>Reports, blocks and moderation</h2>
+<p>You can report another user (for example for their name, character, harassment or spam) and block users. Blocking works both ways: neither of you sees the other on clan leaderboards, profiles or notifications, and the other person isn't told. Reports are reviewed by us. We may remove names or characters, remove members from clans, delete clans, or suspend or delete accounts. We have zero tolerance for objectionable content, harassment, hate, sexual content, impersonation or abusive behaviour, and we aim to act on reports within 24 hours. A report includes who made it, who it's about, the clan (if any), the reason and an optional note. Display names and clan names are also checked against a list of banned words. Reports are deleted when the account of the person who made them, or the person they're about, is deleted.</p>
+
+<h2>Who processes the data, and where</h2>
+<p>Our database and server functions are hosted with Supabase in their Sydney region, so the information we store is kept in Australia. Supabase Inc. and Apple, which provides Sign in with Apple and delivers clan notifications through Apple Push Notification service, are service providers based in the United States, so your information may be disclosed to or accessed by recipients outside Australia while they provide these services. These providers only process data to provide their service to us. We don't sell, rent or share your information with anyone else, and we don't use data brokers.</p>
 
 <h2>How long we keep it</h2>
-<p>We keep your account data while you have an account. Daily totals for a clan are removed when you leave that clan. Finished round results stay with the clan; if you delete your account your name in them is replaced with "Former member". Technical records are deleted automatically within days.</p>
+<p>We keep your account data while you have an account. A clan's daily totals for you are removed when you leave that clan. Finished round results stay with the clan; if you delete your account, your name in them is replaced with "Former member". Technical records are deleted automatically, most within hours and all within 30 days.</p>
 
-<h2>Deleting your data</h2>
-<p>In the app, go to <strong>Settings &rarr; Delete account</strong>. This removes you from every clan (ownership passes to another member), deletes your name, totals, device tokens and preferences, revokes Clocked's access to your Apple ID, and deletes your account. Data on your iPhone is removed when you delete the app.</p>
+<h2>Deleting your account</h2>
+<p>In the app, go to <strong>Settings &rarr; Delete account</strong>. This removes you from every clan (ownership passes to another member, and an empty clan is deleted), deletes your display name, character, totals, activity records, device tokens and preferences, revokes Clocked's access to your Apple ID, and deletes your account. Finished round results keep your placing as "Former member". Reports made by you or about you are deleted too. Deleted data is removed from our systems within 7 days. Data on your iPhone is removed when you delete the app.</p>
 
-<h2>Children</h2>
-<p>Clocked is not directed at children under 13, and we do not knowingly collect their data.</p>
+<h2>If something goes wrong</h2>
+<p>If personal information we hold is lost or accessed without permission, we will act quickly to contain it and assess the harm. If it is likely to cause serious harm, we will notify the people affected and the Office of the Australian Information Commissioner, as the Notifiable Data Breaches scheme requires. Because we don't store email addresses, we will tell you through a notice in the app and on this website.</p>
 
-<h2>Your rights</h2>
-<p>Depending on where you live (including under the Australian Privacy Act), you may ask to access, correct or delete your information, or complain about how it is handled. Contact us at the address below; you can also contact the Office of the Australian Information Commissioner.</p>
+<h2>If Clocked is sold</h2>
+<p>If Clocked, or the business or assets behind it, is sold, merged or acquired, your information may be transferred to the new owner. They must keep to this policy, or ask for your consent before changing how your information is used. We will tell you in the app before the transfer happens, and you can delete your account first if you'd rather.</p>
 
-<h2>Changes</h2>
-<p>If this policy changes, we will update the date above and, for significant changes, tell you in the app.</p>
+<h2>Your rights and complaints</h2>
+<p>You can ask to access, correct or delete the information we hold about you. You can change your display name and character in the app, and delete your account there too. For anything else, contact us at <a data-legal-mail href="mailto:clockedscreentime@gmail.com">clockedscreentime@gmail.com</a>; we'll respond within a reasonable time, usually within 30 days. If you have a complaint about how we handle your information, please contact us first so we can fix it. If you're not satisfied with our answer, you can complain to the Office of the Australian Information Commissioner at <a href="https://www.oaic.gov.au">oaic.gov.au</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>This policy has a version number (above). If we make a material change, we'll update the version and date, and the app will ask you to read and agree to the new version before you keep using it.</p>
 
 <h2>Contact</h2>
-<p>MD Production, Australia<br><a href="mailto:mdproduction147@gmail.com">mdproduction147@gmail.com</a></p>
+<p><span data-legal="operatorName">MD Production</span>, <span data-legal="country">Australia</span><br><a data-legal-mail href="mailto:clockedscreentime@gmail.com">clockedscreentime@gmail.com</a></p>
+
+<p class="muted"><a href="terms.html">Terms of Use</a></p>
 </body>
 </html>

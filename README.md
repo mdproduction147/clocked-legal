@@ -1,2 +1,1 @@
-# clocked-legal
-Privacy policy and terms of use for the Clocked iPhone app
+Privacy policy and terms for the Clocked app.
