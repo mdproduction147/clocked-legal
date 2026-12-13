@@ -78,7 +78,7 @@
   <li>a random install ID, made once when you install Clocked, so the server knows your phone can send these updates (it records when your phone first did, and when it was last used);</li>
   <li>about once a minute while you're using an app you track with Screen Time, a signal that you're still using it, with the number of minutes so far (our server notes the time it arrives);</li>
   <li>the Live Activity's push token (a code from Apple that lets our server end that one timer), and whether it's a test or App Store build;</li>
-  <li>the latest time the timer should end if no signals ever arrive (your session time limit plus 5 minutes), whether this iPhone has sent such signals before, and whether the app you opened is one Screen Time doesn't track on this iPhone (each only yes or no; the app names stay on your iPhone).</li>
+  <li>the latest time the timer should end if no signals ever arrive (8 hours after it starts), whether this iPhone has sent such signals before, and whether the app you opened is one Screen Time doesn't track on this iPhone (each only yes or no; the app names stay on your iPhone).</li>
 </ul>
 <p>When the signals stop, for example because you locked your phone with the app still open, our server sends one push through Apple to end the timer on your Lock Screen. It never contains app names, Screen Time tokens or anything that links it to your account. Session records are deleted within 24 hours, and an install ID 90 days after your phone last used it.</p>
 
