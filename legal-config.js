@@ -3,8 +3,8 @@ window.CLOCKED_LEGAL = {
   operatorName: "MD Production",
   country: "Australia",
   contactEmail: "clockedscreentime@gmail.com",
-  version: "2026-12",
-  lastUpdated: "9 December 2026"
+  version: "2026-12-10",
+  lastUpdated: "10 December 2026"
 };
 
 // Fills <span data-legal="key"> with the value above, and makes <a data-legal-mail> a mailto link.
